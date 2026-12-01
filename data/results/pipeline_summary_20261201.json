@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-01T00:56:46.647068",
+  "timestamp": "2026-12-01T08:17:07.719470",
   "pipeline_version": "1.0.0",
   "data_summary": {
-    "total_transactions": 8435,
+    "total_transactions": 8442,
     "unique_counties": 159,
     "date_range": {
       "min_date": "2026-06-04",
@@ -10,52 +10,52 @@
     }
   },
   "flips_summary": {
-    "total_flips": 368,
-    "total_profit": 41286336.0,
-    "avg_profit": 112191.13043478261,
-    "avg_hold_days": 80.37228260869566
+    "total_flips": 380,
+    "total_profit": 42994922.0,
+    "avg_profit": 113144.53157894737,
+    "avg_hold_days": 78.9578947368421
   },
   "investors_summary": {
     "total_investors": 18,
     "top_5_investors": [
       {
-        "investor_name": "Metro Flip Team",
+        "investor_name": "Urban Development LLC",
         "total_flips": 29,
-        "total_profit": 3248229.0,
-        "avg_profit_per_flip": 112007.89655172414,
-        "avg_hold_days": 83.96551724137932,
+        "total_profit": 3373304.0,
+        "avg_profit_per_flip": 116320.8275862069,
+        "avg_hold_days": 82.37931034482759,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Property Solutions GA",
+        "investor_name": "Georgia Home Solutions",
         "total_flips": 28,
-        "total_profit": 3077097.0,
-        "avg_profit_per_flip": 109896.32142857143,
-        "avg_hold_days": 89.57142857142857,
+        "total_profit": 3072705.0,
+        "avg_profit_per_flip": 109739.46428571429,
+        "avg_hold_days": 83.5,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Renovation Experts",
+        "investor_name": "Fix & Flip GA",
         "total_flips": 26,
-        "total_profit": 3049280.0,
-        "avg_profit_per_flip": 117280.0,
-        "avg_hold_days": 75.76923076923077,
+        "total_profit": 2979310.0,
+        "avg_profit_per_flip": 114588.84615384616,
+        "avg_hold_days": 80.0,
         "avg_roi": 100.0
       },
       {
         "investor_name": "Capital Flip Group",
-        "total_flips": 24,
-        "total_profit": 2823776.0,
-        "avg_profit_per_flip": 117657.33333333333,
-        "avg_hold_days": 71.0,
+        "total_flips": 25,
+        "total_profit": 2889294.0,
+        "avg_profit_per_flip": 115571.76,
+        "avg_hold_days": 77.4,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Southern Holdings Inc",
-        "total_flips": 23,
-        "total_profit": 2733959.0,
-        "avg_profit_per_flip": 118867.78260869565,
-        "avg_hold_days": 69.69565217391305,
+        "investor_name": "Georgia Renovation Group",
+        "total_flips": 24,
+        "total_profit": 2697571.0,
+        "avg_profit_per_flip": 112398.79166666667,
+        "avg_hold_days": 75.66666666666667,
         "avg_roi": 100.0
       }
     ]

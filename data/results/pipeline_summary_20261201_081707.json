@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-01T08:17:07.719470",
+  "pipeline_version": "1.0.0",
+  "data_summary": {
+    "total_transactions": 8442,
+    "unique_counties": 159,
+    "date_range": {
+      "min_date": "2026-06-04",
+      "max_date": "2026-12-01"
+    }
+  },
+  "flips_summary": {
+    "total_flips": 380,
+    "total_profit": 42994922.0,
+    "avg_profit": 113144.53157894737,
+    "avg_hold_days": 78.9578947368421
+  },
+  "investors_summary": {
+    "total_investors": 18,
+    "top_5_investors": [
+      {
+        "investor_name": "Urban Development LLC",
+        "total_flips": 29,
+        "total_profit": 3373304.0,
+        "avg_profit_per_flip": 116320.8275862069,
+        "avg_hold_days": 82.37931034482759,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Georgia Home Solutions",
+        "total_flips": 28,
+        "total_profit": 3072705.0,
+        "avg_profit_per_flip": 109739.46428571429,
+        "avg_hold_days": 83.5,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Fix & Flip GA",
+        "total_flips": 26,
+        "total_profit": 2979310.0,
+        "avg_profit_per_flip": 114588.84615384616,
+        "avg_hold_days": 80.0,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Capital Flip Group",
+        "total_flips": 25,
+        "total_profit": 2889294.0,
+        "avg_profit_per_flip": 115571.76,
+        "avg_hold_days": 77.4,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Georgia Renovation Group",
+        "total_flips": 24,
+        "total_profit": 2697571.0,
+        "avg_profit_per_flip": 112398.79166666667,
+        "avg_hold_days": 75.66666666666667,
+        "avg_roi": 100.0
+      }
+    ]
+  }
+}
