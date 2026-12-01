@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-01T00:56:46.647068",
+  "pipeline_version": "1.0.0",
+  "data_summary": {
+    "total_transactions": 8435,
+    "unique_counties": 159,
+    "date_range": {
+      "min_date": "2026-06-04",
+      "max_date": "2026-12-01"
+    }
+  },
+  "flips_summary": {
+    "total_flips": 368,
+    "total_profit": 41286336.0,
+    "avg_profit": 112191.13043478261,
+    "avg_hold_days": 80.37228260869566
+  },
+  "investors_summary": {
+    "total_investors": 18,
+    "top_5_investors": [
+      {
+        "investor_name": "Metro Flip Team",
+        "total_flips": 29,
+        "total_profit": 3248229.0,
+        "avg_profit_per_flip": 112007.89655172414,
+        "avg_hold_days": 83.96551724137932,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Property Solutions GA",
+        "total_flips": 28,
+        "total_profit": 3077097.0,
+        "avg_profit_per_flip": 109896.32142857143,
+        "avg_hold_days": 89.57142857142857,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Renovation Experts",
+        "total_flips": 26,
+        "total_profit": 3049280.0,
+        "avg_profit_per_flip": 117280.0,
+        "avg_hold_days": 75.76923076923077,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Capital Flip Group",
+        "total_flips": 24,
+        "total_profit": 2823776.0,
+        "avg_profit_per_flip": 117657.33333333333,
+        "avg_hold_days": 71.0,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Southern Holdings Inc",
+        "total_flips": 23,
+        "total_profit": 2733959.0,
+        "avg_profit_per_flip": 118867.78260869565,
+        "avg_hold_days": 69.69565217391305,
+        "avg_roi": 100.0
+      }
+    ]
+  }
+}
