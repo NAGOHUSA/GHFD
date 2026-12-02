@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-02T10:02:02.981942",
+  "pipeline_version": "1.0.0",
+  "data_summary": {
+    "total_transactions": 8426,
+    "unique_counties": 159,
+    "date_range": {
+      "min_date": "2026-06-05",
+      "max_date": "2026-12-02"
+    }
+  },
+  "flips_summary": {
+    "total_flips": 374,
+    "total_profit": 42638771.0,
+    "avg_profit": 114007.40909090909,
+    "avg_hold_days": 81.80213903743315
+  },
+  "investors_summary": {
+    "total_investors": 18,
+    "top_5_investors": [
+      {
+        "investor_name": "Peach State Investments",
+        "total_flips": 28,
+        "total_profit": 2951013.0,
+        "avg_profit_per_flip": 105393.32142857143,
+        "avg_hold_days": 73.89285714285714,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Residential Ventures",
+        "total_flips": 25,
+        "total_profit": 2853729.0,
+        "avg_profit_per_flip": 114149.16,
+        "avg_hold_days": 95.48,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Investor Collective",
+        "total_flips": 24,
+        "total_profit": 2853102.0,
+        "avg_profit_per_flip": 118879.25,
+        "avg_hold_days": 82.375,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Georgia Home Solutions",
+        "total_flips": 24,
+        "total_profit": 2646674.0,
+        "avg_profit_per_flip": 110278.08333333333,
+        "avg_hold_days": 85.16666666666667,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Fix & Flip GA",
+        "total_flips": 24,
+        "total_profit": 2734849.0,
+        "avg_profit_per_flip": 113952.04166666667,
+        "avg_hold_days": 77.95833333333333,
+        "avg_roi": 100.0
+      }
+    ]
+  }
+}
