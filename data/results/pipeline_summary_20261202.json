@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-02T10:02:02.981942",
+  "timestamp": "2026-12-02T14:50:05.208244",
   "pipeline_version": "1.0.0",
   "data_summary": {
-    "total_transactions": 8426,
+    "total_transactions": 8430,
     "unique_counties": 159,
     "date_range": {
       "min_date": "2026-06-05",
@@ -10,52 +10,52 @@
     }
   },
   "flips_summary": {
-    "total_flips": 374,
-    "total_profit": 42638771.0,
-    "avg_profit": 114007.40909090909,
-    "avg_hold_days": 81.80213903743315
+    "total_flips": 362,
+    "total_profit": 41521227.0,
+    "avg_profit": 114699.52209944751,
+    "avg_hold_days": 76.853591160221
   },
   "investors_summary": {
     "total_investors": 18,
     "top_5_investors": [
       {
-        "investor_name": "Peach State Investments",
-        "total_flips": 28,
-        "total_profit": 2951013.0,
-        "avg_profit_per_flip": 105393.32142857143,
-        "avg_hold_days": 73.89285714285714,
+        "investor_name": "Metro Atlanta Investments",
+        "total_flips": 29,
+        "total_profit": 3331670.0,
+        "avg_profit_per_flip": 114885.1724137931,
+        "avg_hold_days": 74.93103448275862,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Residential Ventures",
+        "investor_name": "Capital Flip Group",
         "total_flips": 25,
-        "total_profit": 2853729.0,
-        "avg_profit_per_flip": 114149.16,
-        "avg_hold_days": 95.48,
+        "total_profit": 3001106.0,
+        "avg_profit_per_flip": 120044.24,
+        "avg_hold_days": 74.08,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Investor Collective",
+        "investor_name": "Atlanta Flip Masters LLC",
         "total_flips": 24,
-        "total_profit": 2853102.0,
-        "avg_profit_per_flip": 118879.25,
-        "avg_hold_days": 82.375,
+        "total_profit": 2711303.0,
+        "avg_profit_per_flip": 112970.95833333333,
+        "avg_hold_days": 77.5,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Georgia Home Solutions",
-        "total_flips": 24,
-        "total_profit": 2646674.0,
-        "avg_profit_per_flip": 110278.08333333333,
-        "avg_hold_days": 85.16666666666667,
+        "investor_name": "Peachtree RE Group",
+        "total_flips": 22,
+        "total_profit": 2481603.0,
+        "avg_profit_per_flip": 112800.13636363637,
+        "avg_hold_days": 75.22727272727273,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Fix & Flip GA",
-        "total_flips": 24,
-        "total_profit": 2734849.0,
-        "avg_profit_per_flip": 113952.04166666667,
-        "avg_hold_days": 77.95833333333333,
+        "investor_name": "Peach State Investments",
+        "total_flips": 22,
+        "total_profit": 2401951.0,
+        "avg_profit_per_flip": 109179.59090909091,
+        "avg_hold_days": 76.81818181818181,
         "avg_roi": 100.0
       }
     ]
