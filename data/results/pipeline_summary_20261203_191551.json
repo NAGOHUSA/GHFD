@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-03T19:15:51.341076",
+  "pipeline_version": "1.0.0",
+  "data_summary": {
+    "total_transactions": 8460,
+    "unique_counties": 159,
+    "date_range": {
+      "min_date": "2026-06-06",
+      "max_date": "2026-12-03"
+    }
+  },
+  "flips_summary": {
+    "total_flips": 384,
+    "total_profit": 44131085.0,
+    "avg_profit": 114924.70052083333,
+    "avg_hold_days": 76.77864583333333
+  },
+  "investors_summary": {
+    "total_investors": 18,
+    "top_5_investors": [
+      {
+        "investor_name": "Urban Development LLC",
+        "total_flips": 30,
+        "total_profit": 3470129.0,
+        "avg_profit_per_flip": 115670.96666666666,
+        "avg_hold_days": 73.03333333333333,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Metro Flip Team",
+        "total_flips": 26,
+        "total_profit": 2685294.0,
+        "avg_profit_per_flip": 103280.53846153847,
+        "avg_hold_days": 77.88461538461539,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Property Solutions GA",
+        "total_flips": 25,
+        "total_profit": 2955972.0,
+        "avg_profit_per_flip": 118238.88,
+        "avg_hold_days": 90.16,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Residential Ventures",
+        "total_flips": 25,
+        "total_profit": 2927529.0,
+        "avg_profit_per_flip": 117101.16,
+        "avg_hold_days": 73.08,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Peachtree RE Group",
+        "total_flips": 25,
+        "total_profit": 2801373.0,
+        "avg_profit_per_flip": 112054.92,
+        "avg_hold_days": 78.56,
+        "avg_roi": 100.0
+      }
+    ]
+  }
+}
