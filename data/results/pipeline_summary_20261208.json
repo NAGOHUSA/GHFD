@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-08T05:57:05.943555",
+  "timestamp": "2026-12-08T23:03:14.946645",
   "pipeline_version": "1.0.0",
   "data_summary": {
-    "total_transactions": 8428,
+    "total_transactions": 8452,
     "unique_counties": 159,
     "date_range": {
       "min_date": "2026-06-11",
@@ -10,52 +10,52 @@
     }
   },
   "flips_summary": {
-    "total_flips": 354,
-    "total_profit": 40002423.0,
-    "avg_profit": 113001.19491525424,
-    "avg_hold_days": 79.98870056497175
+    "total_flips": 386,
+    "total_profit": 44541049.0,
+    "avg_profit": 115391.31865284975,
+    "avg_hold_days": 78.36528497409327
   },
   "investors_summary": {
     "total_investors": 18,
     "top_5_investors": [
       {
-        "investor_name": "Capital Flip Group",
-        "total_flips": 26,
-        "total_profit": 3010271.0,
-        "avg_profit_per_flip": 115779.65384615384,
-        "avg_hold_days": 80.88461538461539,
+        "investor_name": "Metro Atlanta Investments",
+        "total_flips": 28,
+        "total_profit": 3265491.0,
+        "avg_profit_per_flip": 116624.67857142857,
+        "avg_hold_days": 74.57142857142857,
         "avg_roi": 100.0
       },
       {
         "investor_name": "Georgia Home Solutions",
-        "total_flips": 24,
-        "total_profit": 2692777.0,
-        "avg_profit_per_flip": 112199.04166666667,
-        "avg_hold_days": 80.375,
+        "total_flips": 27,
+        "total_profit": 3311377.0,
+        "avg_profit_per_flip": 122643.5925925926,
+        "avg_hold_days": 86.88888888888889,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Atlanta Capital Partners",
-        "total_flips": 23,
-        "total_profit": 2560856.0,
-        "avg_profit_per_flip": 111341.56521739131,
-        "avg_hold_days": 88.04347826086956,
+        "investor_name": "Urban Development LLC",
+        "total_flips": 25,
+        "total_profit": 3105621.0,
+        "avg_profit_per_flip": 124224.84,
+        "avg_hold_days": 79.48,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Atlanta Flip Masters LLC",
-        "total_flips": 22,
-        "total_profit": 2544521.0,
-        "avg_profit_per_flip": 115660.04545454546,
-        "avg_hold_days": 74.9090909090909,
+        "investor_name": "Peachtree RE Group",
+        "total_flips": 25,
+        "total_profit": 2939670.0,
+        "avg_profit_per_flip": 117586.8,
+        "avg_hold_days": 73.76,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Georgia Property Investors",
-        "total_flips": 22,
-        "total_profit": 2628742.0,
-        "avg_profit_per_flip": 119488.27272727272,
-        "avg_hold_days": 87.95454545454545,
+        "investor_name": "Fix & Flip GA",
+        "total_flips": 25,
+        "total_profit": 2847528.0,
+        "avg_profit_per_flip": 113901.12,
+        "avg_hold_days": 77.12,
         "avg_roi": 100.0
       }
     ]
