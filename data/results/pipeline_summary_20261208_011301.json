@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-08T01:13:01.357460",
+  "pipeline_version": "1.0.0",
+  "data_summary": {
+    "total_transactions": 8424,
+    "unique_counties": 159,
+    "date_range": {
+      "min_date": "2026-06-11",
+      "max_date": "2026-12-08"
+    }
+  },
+  "flips_summary": {
+    "total_flips": 368,
+    "total_profit": 41639179.0,
+    "avg_profit": 113149.94293478261,
+    "avg_hold_days": 82.50815217391305
+  },
+  "investors_summary": {
+    "total_investors": 18,
+    "top_5_investors": [
+      {
+        "investor_name": "Southern Holdings Inc",
+        "total_flips": 27,
+        "total_profit": 3162446.0,
+        "avg_profit_per_flip": 117127.62962962964,
+        "avg_hold_days": 78.18518518518519,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Fix & Flip GA",
+        "total_flips": 25,
+        "total_profit": 2825942.0,
+        "avg_profit_per_flip": 113037.68,
+        "avg_hold_days": 88.24,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Investor Collective",
+        "total_flips": 25,
+        "total_profit": 2779307.0,
+        "avg_profit_per_flip": 111172.28,
+        "avg_hold_days": 90.52,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Atlanta Capital Partners",
+        "total_flips": 24,
+        "total_profit": 2719337.0,
+        "avg_profit_per_flip": 113305.70833333333,
+        "avg_hold_days": 77.45833333333333,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Urban Development LLC",
+        "total_flips": 24,
+        "total_profit": 2844255.0,
+        "avg_profit_per_flip": 118510.625,
+        "avg_hold_days": 77.91666666666667,
+        "avg_roi": 100.0
+      }
+    ]
+  }
+}
