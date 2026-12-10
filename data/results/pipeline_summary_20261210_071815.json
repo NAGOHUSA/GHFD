@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-10T07:18:15.681762",
+  "pipeline_version": "1.0.0",
+  "data_summary": {
+    "total_transactions": 8440,
+    "unique_counties": 159,
+    "date_range": {
+      "min_date": "2026-06-13",
+      "max_date": "2026-12-10"
+    }
+  },
+  "flips_summary": {
+    "total_flips": 385,
+    "total_profit": 43854033.0,
+    "avg_profit": 113906.57922077923,
+    "avg_hold_days": 78.3922077922078
+  },
+  "investors_summary": {
+    "total_investors": 18,
+    "top_5_investors": [
+      {
+        "investor_name": "Atlanta Flip Masters LLC",
+        "total_flips": 27,
+        "total_profit": 3198105.0,
+        "avg_profit_per_flip": 118448.33333333333,
+        "avg_hold_days": 88.77777777777777,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Fix & Flip GA",
+        "total_flips": 27,
+        "total_profit": 3138550.0,
+        "avg_profit_per_flip": 116242.5925925926,
+        "avg_hold_days": 88.74074074074075,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Renovation Experts",
+        "total_flips": 27,
+        "total_profit": 3162352.0,
+        "avg_profit_per_flip": 117124.14814814815,
+        "avg_hold_days": 80.74074074074075,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Peachtree RE Group",
+        "total_flips": 27,
+        "total_profit": 2883733.0,
+        "avg_profit_per_flip": 106804.92592592593,
+        "avg_hold_days": 77.29629629629629,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Georgia Home Solutions",
+        "total_flips": 26,
+        "total_profit": 2750440.0,
+        "avg_profit_per_flip": 105786.15384615384,
+        "avg_hold_days": 78.0,
+        "avg_roi": 100.0
+      }
+    ]
+  }
+}
