@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-16T20:45:23.810500",
+  "timestamp": "2026-12-16T23:43:34.520940",
   "pipeline_version": "1.0.0",
   "data_summary": {
-    "total_transactions": 8438,
+    "total_transactions": 8453,
     "unique_counties": 159,
     "date_range": {
       "min_date": "2026-06-19",
@@ -10,52 +10,52 @@
     }
   },
   "flips_summary": {
-    "total_flips": 368,
-    "total_profit": 42303996.0,
-    "avg_profit": 114956.51086956522,
-    "avg_hold_days": 77.46739130434783
+    "total_flips": 386,
+    "total_profit": 43966078.0,
+    "avg_profit": 113901.75647668394,
+    "avg_hold_days": 80.30051813471502
   },
   "investors_summary": {
     "total_investors": 18,
     "top_5_investors": [
       {
-        "investor_name": "Urban Development LLC",
-        "total_flips": 35,
-        "total_profit": 4096402.0,
-        "avg_profit_per_flip": 117040.05714285714,
-        "avg_hold_days": 71.34285714285714,
-        "avg_roi": 100.0
-      },
-      {
-        "investor_name": "Georgia Renovation Group",
+        "investor_name": "Atlanta Flip Masters LLC",
         "total_flips": 30,
-        "total_profit": 3445626.0,
-        "avg_profit_per_flip": 114854.2,
-        "avg_hold_days": 83.53333333333333,
+        "total_profit": 3293757.0,
+        "avg_profit_per_flip": 109791.9,
+        "avg_hold_days": 83.43333333333334,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Property Solutions GA",
-        "total_flips": 28,
-        "total_profit": 3097817.0,
-        "avg_profit_per_flip": 110636.32142857143,
-        "avg_hold_days": 78.78571428571429,
+        "investor_name": "Metro Flip Team",
+        "total_flips": 29,
+        "total_profit": 3340623.0,
+        "avg_profit_per_flip": 115193.89655172414,
+        "avg_hold_days": 91.72413793103448,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Renovation Experts",
-        "total_flips": 24,
-        "total_profit": 2893310.0,
-        "avg_profit_per_flip": 120554.58333333333,
-        "avg_hold_days": 82.375,
+        "investor_name": "Peachtree RE Group",
+        "total_flips": 26,
+        "total_profit": 2882917.0,
+        "avg_profit_per_flip": 110881.42307692308,
+        "avg_hold_days": 75.15384615384616,
         "avg_roi": 100.0
       },
       {
         "investor_name": "Metro Atlanta Investments",
-        "total_flips": 22,
-        "total_profit": 2362447.0,
-        "avg_profit_per_flip": 107383.95454545454,
-        "avg_hold_days": 84.5,
+        "total_flips": 25,
+        "total_profit": 2708875.0,
+        "avg_profit_per_flip": 108355.0,
+        "avg_hold_days": 75.84,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Georgia Renovation Group",
+        "total_flips": 24,
+        "total_profit": 2792114.0,
+        "avg_profit_per_flip": 116338.08333333333,
+        "avg_hold_days": 75.875,
         "avg_roi": 100.0
       }
     ]
