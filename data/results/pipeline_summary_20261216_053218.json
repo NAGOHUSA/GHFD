@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-16T05:32:18.545461",
+  "pipeline_version": "1.0.0",
+  "data_summary": {
+    "total_transactions": 8426,
+    "unique_counties": 159,
+    "date_range": {
+      "min_date": "2026-06-19",
+      "max_date": "2026-12-16"
+    }
+  },
+  "flips_summary": {
+    "total_flips": 369,
+    "total_profit": 42237320.0,
+    "avg_profit": 114464.28184281843,
+    "avg_hold_days": 78.21409214092141
+  },
+  "investors_summary": {
+    "total_investors": 18,
+    "top_5_investors": [
+      {
+        "investor_name": "Fix & Flip GA",
+        "total_flips": 28,
+        "total_profit": 3103718.0,
+        "avg_profit_per_flip": 110847.07142857143,
+        "avg_hold_days": 67.96428571428571,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Peach State Investments",
+        "total_flips": 26,
+        "total_profit": 2896052.0,
+        "avg_profit_per_flip": 111386.61538461539,
+        "avg_hold_days": 85.15384615384616,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Property Solutions GA",
+        "total_flips": 26,
+        "total_profit": 3160624.0,
+        "avg_profit_per_flip": 121562.46153846153,
+        "avg_hold_days": 66.3076923076923,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Investor Collective",
+        "total_flips": 25,
+        "total_profit": 2918417.0,
+        "avg_profit_per_flip": 116736.68,
+        "avg_hold_days": 75.12,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Metro Atlanta Investments",
+        "total_flips": 25,
+        "total_profit": 2846524.0,
+        "avg_profit_per_flip": 113860.96,
+        "avg_hold_days": 81.6,
+        "avg_roi": 100.0
+      }
+    ]
+  }
+}
