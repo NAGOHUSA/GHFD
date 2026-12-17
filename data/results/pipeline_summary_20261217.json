@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-17T17:37:33.916478",
+  "timestamp": "2026-12-17T21:44:32.800880",
   "pipeline_version": "1.0.0",
   "data_summary": {
-    "total_transactions": 8427,
+    "total_transactions": 8432,
     "unique_counties": 159,
     "date_range": {
       "min_date": "2026-06-20",
@@ -10,52 +10,52 @@
     }
   },
   "flips_summary": {
-    "total_flips": 384,
-    "total_profit": 43976242.0,
-    "avg_profit": 114521.46354166667,
-    "avg_hold_days": 77.765625
+    "total_flips": 380,
+    "total_profit": 43944236.0,
+    "avg_profit": 115642.72631578948,
+    "avg_hold_days": 77.01578947368421
   },
   "investors_summary": {
     "total_investors": 18,
     "top_5_investors": [
       {
-        "investor_name": "Metro Atlanta Investments",
-        "total_flips": 35,
-        "total_profit": 3996537.0,
-        "avg_profit_per_flip": 114186.77142857143,
-        "avg_hold_days": 76.02857142857142,
+        "investor_name": "Georgia Property Investors",
+        "total_flips": 27,
+        "total_profit": 3096883.0,
+        "avg_profit_per_flip": 114699.37037037036,
+        "avg_hold_days": 73.0,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Property Solutions GA",
+        "investor_name": "Urban Development LLC",
         "total_flips": 26,
-        "total_profit": 3014995.0,
-        "avg_profit_per_flip": 115961.34615384616,
-        "avg_hold_days": 85.23076923076923,
+        "total_profit": 2882684.0,
+        "avg_profit_per_flip": 110872.46153846153,
+        "avg_hold_days": 85.5,
         "avg_roi": 100.0
       },
       {
-        "investor_name": "Georgia Renovation Group",
+        "investor_name": "Peach State Investments",
         "total_flips": 25,
-        "total_profit": 2986400.0,
-        "avg_profit_per_flip": 119456.0,
-        "avg_hold_days": 68.12,
+        "total_profit": 2982815.0,
+        "avg_profit_per_flip": 119312.6,
+        "avg_hold_days": 74.48,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Quick Turn Properties",
+        "total_flips": 25,
+        "total_profit": 2807540.0,
+        "avg_profit_per_flip": 112301.6,
+        "avg_hold_days": 64.56,
         "avg_roi": 100.0
       },
       {
         "investor_name": "Southern Holdings Inc",
         "total_flips": 24,
-        "total_profit": 2772119.0,
-        "avg_profit_per_flip": 115504.95833333333,
-        "avg_hold_days": 76.08333333333333,
-        "avg_roi": 100.0
-      },
-      {
-        "investor_name": "Peachtree RE Group",
-        "total_flips": 24,
-        "total_profit": 2524012.0,
-        "avg_profit_per_flip": 105167.16666666667,
-        "avg_hold_days": 71.20833333333333,
+        "total_profit": 2937424.0,
+        "avg_profit_per_flip": 122392.66666666667,
+        "avg_hold_days": 76.54166666666667,
         "avg_roi": 100.0
       }
     ]
