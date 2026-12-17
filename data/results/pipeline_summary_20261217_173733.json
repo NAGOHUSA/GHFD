@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-17T17:37:33.916478",
+  "pipeline_version": "1.0.0",
+  "data_summary": {
+    "total_transactions": 8427,
+    "unique_counties": 159,
+    "date_range": {
+      "min_date": "2026-06-20",
+      "max_date": "2026-12-17"
+    }
+  },
+  "flips_summary": {
+    "total_flips": 384,
+    "total_profit": 43976242.0,
+    "avg_profit": 114521.46354166667,
+    "avg_hold_days": 77.765625
+  },
+  "investors_summary": {
+    "total_investors": 18,
+    "top_5_investors": [
+      {
+        "investor_name": "Metro Atlanta Investments",
+        "total_flips": 35,
+        "total_profit": 3996537.0,
+        "avg_profit_per_flip": 114186.77142857143,
+        "avg_hold_days": 76.02857142857142,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Property Solutions GA",
+        "total_flips": 26,
+        "total_profit": 3014995.0,
+        "avg_profit_per_flip": 115961.34615384616,
+        "avg_hold_days": 85.23076923076923,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Georgia Renovation Group",
+        "total_flips": 25,
+        "total_profit": 2986400.0,
+        "avg_profit_per_flip": 119456.0,
+        "avg_hold_days": 68.12,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Southern Holdings Inc",
+        "total_flips": 24,
+        "total_profit": 2772119.0,
+        "avg_profit_per_flip": 115504.95833333333,
+        "avg_hold_days": 76.08333333333333,
+        "avg_roi": 100.0
+      },
+      {
+        "investor_name": "Peachtree RE Group",
+        "total_flips": 24,
+        "total_profit": 2524012.0,
+        "avg_profit_per_flip": 105167.16666666667,
+        "avg_hold_days": 71.20833333333333,
+        "avg_roi": 100.0
+      }
+    ]
+  }
+}
